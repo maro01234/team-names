@@ -67,4 +67,4 @@ JDK 21以上で ECLIPSE_PLUGINS に Eclipse の依存JARがあるフォルダー
 
 ## ライセンス
 
-[MIT](LICENSE)。Team Names は Eclipse JDT を使用し、codespell の辞書は含みません。
+[MIT](LICENSE)。Team Names は Eclipse JDT を使用。
